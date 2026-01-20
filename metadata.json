@@ -1,0 +1,5 @@
+{
+  "name": "J.A.R.V.I.S. Command Center",
+  "description": "An advanced AI assistant interface inspired by Tony Stark's JARVIS, featuring autonomous planning, sophisticated greeting protocols, and high-performance Gemini integration.",
+  "requestFramePermissions": []
+}
